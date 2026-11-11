@@ -478,6 +478,8 @@ cd backend
 ./mvnw test
 ```
 
+> **Status:** the test files are currently Angular/Spring scaffolds (component-creation and context-load smoke tests). Real service, controller and interceptor tests are not written yet.
+
 ---
 
 ## Key Design Decisions
@@ -501,7 +503,7 @@ cd backend
 ## Author
 
 **Harsh Soni**  
-[GitHub](https://github.com/harshcode1) · [LinkedIn](https://linkedin.com/in/harshsoni9995)
+[GitHub](https://github.com/harshcode1) · [LinkedIn](https://linkedin.com/in/harsh-soni)
 
 ---
 
